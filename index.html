@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEON TASKS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div>
+        <h1>NEON TASKS</h1>
+        <p class="subtitle">Aufträge organisieren. Fortschritt sichtbar machen.</p>
+      </div>
+    </header>
+
+    <section class="panel">
+      <div class="forms">
+        <form id="category-form">
+          <h2>Neue Kategorie</h2>
+          <label for="category-name">Kategoriename</label>
+          <input id="category-name" maxlength="40" placeholder="z. B. Arbeit" required>
+          <button type="submit">Kategorie erstellen</button>
+        </form>
+
+        <form id="task-form">
+          <h2>Neuer Auftrag</h2>
+          <label for="task-title">Titel</label>
+          <input id="task-title" maxlength="100" placeholder="Was muss erledigt werden?" required>
+
+          <label for="task-category">Kategorie</label>
+          <select id="task-category" required></select>
+
+          <label for="task-deadline">Deadline</label>
+          <input id="task-deadline" type="date">
+
+          <label for="task-checklist">Checkliste (ein Punkt pro Zeile)</label>
+          <textarea id="task-checklist" placeholder="Unterlagen sammeln&#10;Ergebnis prüfen"></textarea>
+
+          <button type="submit">Auftrag hinzufügen</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="categories" class="categories" aria-live="polite"></section>
+  </main>
+</body>
+<script src="main.js"></script>
+</html>
